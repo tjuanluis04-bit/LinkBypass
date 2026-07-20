@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LinkBypass</string>
+    <string name="hint_url">Pega aquí el enlace…</string>
+    <string name="btn_resolve">Resolver enlace</string>
+    <string name="btn_open">Abrir enlace real</string>
+    <string name="btn_copy">Copiar</string>
+    <string name="btn_share">Compartir</string>
+    <string name="result_label">Enlace final:</string>
+    <string name="resolving">Resolviendo redirecciones…</string>
+    <string name="error_invalid_url">Introduce una URL válida (http:// o https://)</string>
+    <string name="error_resolve">No se pudo resolver el enlace: %1$s</string>
+    <string name="copied">Copiado al portapapeles</string>
+</resources>
